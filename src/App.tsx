@@ -21,6 +21,7 @@ import { SlotPickerModal } from './components/SlotPickerModal';
 import { ResetModal } from './components/ResetModal';
 import { ToastContainer, type ToastItem } from './components/ToastContainer';
 import { InteractiveBackground } from './components/InteractiveBackground';
+import { AiDoubtSolver } from './components/AiDoubtSolver';
 import { ROLL_NUMBER } from './utils/formatters';
 
 export function App() {
@@ -234,6 +235,13 @@ export function App() {
       />
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+
+      <AiDoubtSolver
+        state={state}
+        activeMember={activeMember}
+        activeBalance={activeBalance}
+        onSelectOffer={(offer) => setSelectedOfferId(offer.id)}
+      />
     </div>
   );
 }
